@@ -2,7 +2,7 @@
 
 A ServiceNow application for managing employee asset requests through a controlled, role-based approval and delivery workflow. ARMS provides separate Employee and Administrator Service Portal experiences, automated approval routing, request visibility, and secure record access.
 
-> https://saigautam3.github.io/Asset-Request-Management-System/
+> https://saigautam3.github.io/Asset-Request-Management-System
 > **Project type:** ServiceNow application / Service Portal  
 > **Platform:** ServiceNow Personal Developer Instance (PDI)  
 > **Application:** Asset Request Management System  
